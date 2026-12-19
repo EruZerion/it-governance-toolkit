@@ -1,0 +1,651 @@
+{
+  "version": "1.0",
+  "title": "IT Governance Capability Self-Assessment",
+  "description": "Illustrative questionnaire generated from the itgov objective registry. This is not an official COBIT publication.",
+  "scale": {
+    "min": 0,
+    "max": 5
+  },
+  "objectives": [
+    {
+      "code": "EDM01",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "EDM01-Q1",
+          "text": "Are EDM01 (Governance framework) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "EDM01-Q2",
+          "text": "Is EDM01 (Governance framework) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "EDM02",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "EDM02-Q1",
+          "text": "Are EDM02 (Benefits delivery) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "EDM02-Q2",
+          "text": "Is EDM02 (Benefits delivery) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "EDM03",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "EDM03-Q1",
+          "text": "Are EDM03 (Risk optimisation) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "EDM03-Q2",
+          "text": "Is EDM03 (Risk optimisation) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "EDM04",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "EDM04-Q1",
+          "text": "Are EDM04 (Resource optimisation) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "EDM04-Q2",
+          "text": "Is EDM04 (Resource optimisation) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "EDM05",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "EDM05-Q1",
+          "text": "Are EDM05 (Stakeholder engagement) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "EDM05-Q2",
+          "text": "Is EDM05 (Stakeholder engagement) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO01",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO01-Q1",
+          "text": "Are APO01 (Management framework) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO01-Q2",
+          "text": "Is APO01 (Management framework) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO02",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO02-Q1",
+          "text": "Are APO02 (Strategy management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO02-Q2",
+          "text": "Is APO02 (Strategy management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO03",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO03-Q1",
+          "text": "Are APO03 (Enterprise architecture) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO03-Q2",
+          "text": "Is APO03 (Enterprise architecture) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO04",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO04-Q1",
+          "text": "Are APO04 (Innovation management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO04-Q2",
+          "text": "Is APO04 (Innovation management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO05",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO05-Q1",
+          "text": "Are APO05 (Portfolio management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO05-Q2",
+          "text": "Is APO05 (Portfolio management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO06",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO06-Q1",
+          "text": "Are APO06 (Budget and cost management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO06-Q2",
+          "text": "Is APO06 (Budget and cost management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO07",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO07-Q1",
+          "text": "Are APO07 (Human resource management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO07-Q2",
+          "text": "Is APO07 (Human resource management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO08",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO08-Q1",
+          "text": "Are APO08 (Relationship management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO08-Q2",
+          "text": "Is APO08 (Relationship management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO09",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO09-Q1",
+          "text": "Are APO09 (Service agreement management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO09-Q2",
+          "text": "Is APO09 (Service agreement management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO10",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO10-Q1",
+          "text": "Are APO10 (Supplier management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO10-Q2",
+          "text": "Is APO10 (Supplier management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO11",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO11-Q1",
+          "text": "Are APO11 (Quality management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO11-Q2",
+          "text": "Is APO11 (Quality management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO12",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO12-Q1",
+          "text": "Are APO12 (Risk management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO12-Q2",
+          "text": "Is APO12 (Risk management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO13",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO13-Q1",
+          "text": "Are APO13 (Security management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO13-Q2",
+          "text": "Is APO13 (Security management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "APO14",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "APO14-Q1",
+          "text": "Are APO14 (Data management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "APO14-Q2",
+          "text": "Is APO14 (Data management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI01",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI01-Q1",
+          "text": "Are BAI01 (Programme management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI01-Q2",
+          "text": "Is BAI01 (Programme management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI02",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI02-Q1",
+          "text": "Are BAI02 (Requirements definition) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI02-Q2",
+          "text": "Is BAI02 (Requirements definition) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI03",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI03-Q1",
+          "text": "Are BAI03 (Solution design and build) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI03-Q2",
+          "text": "Is BAI03 (Solution design and build) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI04",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI04-Q1",
+          "text": "Are BAI04 (Availability and capacity) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI04-Q2",
+          "text": "Is BAI04 (Availability and capacity) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI05",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI05-Q1",
+          "text": "Are BAI05 (Organisational change) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI05-Q2",
+          "text": "Is BAI05 (Organisational change) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI06",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI06-Q1",
+          "text": "Are BAI06 (IT change management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI06-Q2",
+          "text": "Is BAI06 (IT change management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI07",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI07-Q1",
+          "text": "Are BAI07 (Release and deployment) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI07-Q2",
+          "text": "Is BAI07 (Release and deployment) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI08",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI08-Q1",
+          "text": "Are BAI08 (Knowledge management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI08-Q2",
+          "text": "Is BAI08 (Knowledge management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI09",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI09-Q1",
+          "text": "Are BAI09 (Asset management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI09-Q2",
+          "text": "Is BAI09 (Asset management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI10",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI10-Q1",
+          "text": "Are BAI10 (Configuration management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI10-Q2",
+          "text": "Is BAI10 (Configuration management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "BAI11",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "BAI11-Q1",
+          "text": "Are BAI11 (Project management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "BAI11-Q2",
+          "text": "Is BAI11 (Project management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "DSS01",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "DSS01-Q1",
+          "text": "Are DSS01 (Operations management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "DSS01-Q2",
+          "text": "Is DSS01 (Operations management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "DSS02",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "DSS02-Q1",
+          "text": "Are DSS02 (Service request and incident) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "DSS02-Q2",
+          "text": "Is DSS02 (Service request and incident) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "DSS03",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "DSS03-Q1",
+          "text": "Are DSS03 (Problem management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "DSS03-Q2",
+          "text": "Is DSS03 (Problem management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "DSS04",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "DSS04-Q1",
+          "text": "Are DSS04 (Business continuity) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "DSS04-Q2",
+          "text": "Is DSS04 (Business continuity) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "DSS05",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "DSS05-Q1",
+          "text": "Are DSS05 (Security services) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "DSS05-Q2",
+          "text": "Is DSS05 (Security services) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "DSS06",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "DSS06-Q1",
+          "text": "Are DSS06 (Business process controls) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "DSS06-Q2",
+          "text": "Is DSS06 (Business process controls) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "MEA01",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "MEA01-Q1",
+          "text": "Are MEA01 (Performance monitoring) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "MEA01-Q2",
+          "text": "Is MEA01 (Performance monitoring) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "MEA02",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "MEA02-Q1",
+          "text": "Are MEA02 (Internal control) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "MEA02-Q2",
+          "text": "Is MEA02 (Internal control) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "MEA03",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "MEA03-Q1",
+          "text": "Are MEA03 (Compliance management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "MEA03-Q2",
+          "text": "Is MEA03 (Compliance management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "code": "MEA04",
+      "weight": 1,
+      "questions": [
+        {
+          "id": "MEA04-Q1",
+          "text": "Are MEA04 (Assurance management) activities performed and are outputs produced and evidenced?",
+          "weight": 1
+        },
+        {
+          "id": "MEA04-Q2",
+          "text": "Is MEA04 (Assurance management) planned, owned and monitored with defined roles and performance measures?",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
