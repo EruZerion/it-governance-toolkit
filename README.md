@@ -18,6 +18,12 @@ modelled, validated, scored and reported in plain Python.
 > simplified wording. Do not use this toolkit as the sole basis for audit,
 > certification or compliance decisions.
 
+## 📸 Preview
+
+![Preview](./docs/preview-it-governance-toolkit.png)
+
+*Keluaran nyata dari `python quickstart.py` (snippet Quick start README) dan `head -n 11 report.md`.*
+
 ## Features
 
 - **Objective registry** across `EDM`, `APO`, `BAI`, `DSS` and `MEA`, with
