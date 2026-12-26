@@ -54,7 +54,8 @@ q = load_questionnaire("data/sample-questionnaire.json")
 r = load_responses("data/sample-responses.json")
 res = assess(q, r)
 
-print(res.overall_score, res.target_level, res.questions_answered)
+print("overall", res.overall_score, "target", res.target_level, "answered", res.questions_answered)
+print("domain", res.domain_scores)
 for gap in prioritise(res)[:3]:
     print(gap.code, gap.current, gap.gap, gap.weight, gap.priority)
 ```
@@ -89,8 +90,10 @@ menaikkan prioritasnya walau gap-nya sama.
 python -m unittest discover -s tests
 ```
 
-Menghasilkan 77 tes lulus. Menjalankan `python -m unittest` tanpa `discover`
-akan melaporkan 0 tes karena folder `tests/` tidak berada di root paket.
+Menghasilkan 77 tes lulus. Menjalankan `python -m unittest` tanpa argumen
+melaporkan 0 tes: discovery default tidak menyusuri `tests/` karena folder itu
+bukan paket (tidak punya `__init__.py`), jadi subdirektori tes harus disebut
+eksplisit dengan `-s tests`.
 
 ## Checklist kontributor
 
