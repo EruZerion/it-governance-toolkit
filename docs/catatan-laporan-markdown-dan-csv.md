@@ -65,13 +65,15 @@ Parameter yang memengaruhi keluaran:
 `to_csv(result, gaps=None)` mengembalikan teks CSV, sedangkan
 `export_csv(result, path, gaps=None)` menulis teks itu ke file UTF-8.
 
-Header CSV tetap, satu baris per objective, diurutkan berdasarkan kode:
+Header CSV tetap, satu baris per objective, diurutkan berdasarkan kode (potongan
+dari data sampel, 40 objective total):
 
 ```text
 code,domain,title,current_level,target_level,gap,weight,priority
 APO01,APO,Management framework,2.50,3.00,0.50,1.00,0.50
 APO02,APO,Strategy management,1.50,3.00,1.50,1.00,1.50
 APO03,APO,Enterprise architecture,3.50,3.00,0.00,1.00,0.00
+...
 ```
 
 | Kolom | Sumber |
@@ -85,8 +87,8 @@ APO03,APO,Enterprise architecture,3.50,3.00,0.00,1.00,0.00
 | `weight` | Bobot objective |
 | `priority` | `gap x weight` |
 
-Semua angka diformat dengan `_fmt` (dua desimal). Pemisah baris CSV memakai
-`\n` eksplisit (`lineterminator="\n"`), jadi file konsisten antar platform.
+Semua angka diformat dua desimal. Pemisah baris CSV memakai `\n` eksplisit,
+jadi file konsisten antar platform.
 
 ## Helper `write_report`
 
